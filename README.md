@@ -1,0 +1,2 @@
+# JScode
+Javascript(JS)

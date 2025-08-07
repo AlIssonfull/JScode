@@ -1,0 +1,36 @@
+@charset "UFT=8";
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body, html{
+    background-color:blue;
+    font-size: 1.1em;
+    width: 100vw;
+    height: 100vh;
+}
+
+header{
+    color: white;
+    text-align: center;
+}
+
+section{
+    background: whitesmoke;
+    border-radius: 15px;
+    padding: 15px;
+    width: 350px;
+    margin: auto;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.500);
+}
+div{
+    text-align: center;
+    padding: 5px;
+    margin: 5px;
+}
+
+footer{
+    color: snow;
+    text-align: center;
+    font-style: italic;
+}
